@@ -1,0 +1,41 @@
+[Browse course catalogue](https://campus.udst.edu.qa/psc/csqaprd9_36/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_MD_SP_FL.GBL?Action=U&MD=Y&GMenu=SSR_STUDENT_FL&GComp=SSR_START_PAGE_FL&GPage=SSR_START_PAGE_FL&scname=CS_SSR_MANAGE_CLASSES_NAV)
+
+./AETN2121.qmd
+
+
+./AETN2221.qmd
+
+
+./aetn3111.qmd
+1 class only
+
+[direct link](https://campus.udst.edu.qa/psc/csqaprd9_31/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_MD_CRSEINFO_FL.GBL?Action=U&MD=Y&GMenu=SSR_STUDENT_FL&GComp=SSR_START_PAGE_FL&GPage=SSR_START_PAGE_FL&scname=CS_SSR_MANAGE_CLASSES_NAV)
+
+[indirect link](https://campus.udst.edu.qa/psc/csqaprd9_31/EMPLOYEE/PSFT_CS/c/SSR_STUDENT_FL.SSR_CRSE_INFO_FL.GBL?Page=SSR_CRSE_INFO_FL&Action=U&ACAD_CAREER=CRED&CRSE_ID=004524&CRSE_OFFER_NBR=1&INSTITUTION=CNAQA&STRM=1261&ICAJAX=1&ICMDTarget=start)
+
+
+./aetn4101.qmd
+1 class only
+
+[direct link](https://campus.udst.edu.qa/psc/csqaprd9_43/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_MD_CRSEINFO_FL.GBL?Action=U&MD=Y&GMenu=SSR_STUDENT_FL&GComp=SSR_START_PAGE_FL&GPage=SSR_START_PAGE_FL&scname=CS_SSR_MANAGE_CLASSES_NAV)
+
+[indirect link](https://campus.udst.edu.qa/psc/csqaprd9_43/EMPLOYEE/PSFT_CS/c/SSR_STUDENT_FL.SSR_CRSE_INFO_FL.GBL?Page=SSR_CRSE_INFO_FL&Action=U&ACAD_CAREER=CRED&CRSE_ID=004926&CRSE_OFFER_NBR=1&INSTITUTION=CNAQA&STRM=1261&ICAJAX=1&ICMDTarget=start)
+
+
+./phys1020.qmd
+[direct link](https://campus.udst.edu.qa/psc/csqaprd9_43/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_MD_CRSEINFO_FL.GBL?Action=U&MD=Y&GMenu=SSR_STUDENT_FL&GComp=SSR_START_PAGE_FL&GPage=SSR_START_PAGE_FL&scname=CS_SSR_MANAGE_CLASSES_NAV)
+
+[indirect link](https://campus.udst.edu.qa/psc/csqaprd9_50/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_CRSE_INFO_FL.GBL?Page=SSR_CRSE_INFO_FL&Action=U&ACAD_CAREER=CRED&CRSE_ID=004443&CRSE_OFFER_NBR=1&INSTITUTION=CNAQA&STRM=1261&ICAJAX=1&ICMDTarget=start)
+
+
+./phys1021.qmd
+[direct link](https://campus.udst.edu.qa/psc/csqaprd9_23/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_MD_CRSEINFO_FL.GBL?Action=U&MD=Y&GMenu=SSR_STUDENT_FL&GComp=SSR_START_PAGE_FL&GPage=SSR_START_PAGE_FL&scname=CS_SSR_MANAGE_CLASSES_NAV)
+
+[indirect link](https://campus.udst.edu.qa/psc/csqaprd9_23/EMPLOYEE/PSFT_CS/c/SSR_STUDENT_FL.SSR_CRSE_INFO_FL.GBL?Page=SSR_CRSE_INFO_FL&Action=U&ACAD_CAREER=CRED&CRSE_ID=004443&CRSE_OFFER_NBR=1&INSTITUTION=CNAQA&STRM=1261&ICAJAX=1&ICMDTarget=start)
+
+
+./rsst3002.qmd
+
+[direct link](https://campus.udst.edu.qa/psc/csqaprd9_13/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_MD_CRSEINFO_FL.GBL?Action=U&MD=Y&GMenu=SSR_STUDENT_FL&GComp=SSR_START_PAGE_FL&GPage=SSR_START_PAGE_FL&scname=CS_SSR_MANAGE_CLASSES_NAV)
+
+[indirect link](https://campus.udst.edu.qa/psc/csqaprd9_13/EMPLOYEE/PSFT_CS/c/SSR_STUDENT_FL.SSR_CRSE_INFO_FL.GBL?Page=SSR_CRSE_INFO_FL&Action=U&ACAD_CAREER=CRED&CRSE_ID=005337&CRSE_OFFER_NBR=1&INSTITUTION=CNAQA&STRM=1261&ICAJAX=1&ICMDTarget=start)

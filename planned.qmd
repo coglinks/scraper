@@ -1,0 +1,11 @@
+RSST3002 PROBABILITY & STATISTICAL ANALYSIS
+<!-- AETN4101 CONTINUOUS & DISCRETE-TIME SIGNALS & SYSTEMS -->
+AETN3111 APPLIED ELECTROMAGNETICS
+PYS1020: General Physics
+PHYS1021: General Physics (Lab)
+AETN2121: Analog & Digital Communication
+AETN2221: Analog & Digital Communication (Lab)
+AECH1201 Basic Engineering Calculations
+
+
+AEMA1312 ENGINEERING GRAPHICS = GENG 111 Engineering Graphics
